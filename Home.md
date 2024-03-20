@@ -1,26 +1,2 @@
-# [v1](https://github.com/veovera/enhanced-rtmp/blob/main/docs/enhanced/enhanced-rtmp-v1.md)
-- [ ] Enhancing onMetaData
-- [ ] Defining Additional Video Codecs
-  - [ ] Ingest
-    - [ ] HEVC
-    - [ ] VP9
-    - [ ] AV1
-  - [ ] Playback
-    - [ ] HEVC
-    - [ ] VP9
-    - [ ] AV1
-- [ ] Extending NetConnection connect Command
-- [ ] Metadata Frame
- # [v2](https://github.com/veovera/enhanced-rtmp/blob/main/docs/enhanced/enhanced-rtmp-v2.md)
-- [ ] Enhancements to RTMP and FLV
-- [ ] Enhancing onMetaData
-- [ ] Reconnect Request
-- [ ] Enhanced Video
-  - [ ] Ingest
-    - [ ] VP8
-    - [ ] AV1(HDR)
-  - [ ] Playback
-    - [ ] VP8
-    - [ ] AV1(HDR)
-- [ ] Multitrack Streaming via Enhanced RTMP
-- [ ] Enhancing NetConnection connect Command
+## 🏭 Enhanced RTMP
+* [Supports Enhanced RTMP Status](https://github.com/shogo4405/HaishinKit.kt/wiki/Supports-Enhanced-RTMP-Status)
