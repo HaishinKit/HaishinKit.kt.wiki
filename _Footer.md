@@ -1,1 +1,1 @@
-🇬🇧 [HaishinKit.swift](https://github.com/shogo4405/HaishinKit.swift) | **HaishinKit.kt** | 🇯🇵 [Zenn](https://zenn.dev/shogo4405)
+🇬🇧 [HaishinKit.swift](https://github.com/shogo4405/HaishinKit.swift/wiki) | **HaishinKit.kt** | 🇯🇵 [Zenn](https://zenn.dev/shogo4405)
