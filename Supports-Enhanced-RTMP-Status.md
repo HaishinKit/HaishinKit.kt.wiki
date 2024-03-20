@@ -1,5 +1,5 @@
 # [v1](https://github.com/veovera/enhanced-rtmp/blob/main/docs/enhanced/enhanced-rtmp-v1.md)
-- [x] Enhancing onMetaData
+- [ ] Enhancing onMetaData
 - [ ] Defining Additional Video Codecs
   - [ ] Ingest
     - [ ] HEVC
