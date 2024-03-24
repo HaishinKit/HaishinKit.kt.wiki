@@ -2,11 +2,11 @@
 - [ ] Enhancing onMetaData
 - [ ] Defining Additional Video Codecs
   - [ ] Ingest
-    - [ ] HEVC
+    - [x] HEVC(0.13.4)
     - [ ] VP9
     - [ ] AV1
   - [ ] Playback
-    - [ ] HEVC
+    - [x] HEVC(0.13.4)
     - [ ] VP9
     - [ ] AV1
 - [ ] Extending NetConnection connect Command
